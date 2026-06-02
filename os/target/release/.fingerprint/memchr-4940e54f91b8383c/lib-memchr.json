@@ -1,0 +1,1 @@
+{"rustc":13216847453364577539,"features":"[\"alloc\", \"std\"]","target":7619755063145251745,"profile":17504242664759948721,"path":9485887836336203287,"deps":[],"local":[{"CheckDepInfo":{"dep_info":"release/.fingerprint/memchr-4940e54f91b8383c/dep-lib-memchr"}}],"rustflags":[],"metadata":7513296495906230968,"config":2202906307356721367,"compile_kind":0}
