@@ -31,6 +31,7 @@ $(KERNEL_BIN): kernel
 	@$(OBJCOPY) $(KERNEL_ELF) --strip-all -O binary $@
 
 kernel:
+	@$(MAKE) -C ../user build
 	@cargo build --release
 
 clean:
