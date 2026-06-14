@@ -1,0 +1,9 @@
+# 实验使用 nightly-2022-10-19，不支持 sparse registry；统一使用清华 git 源
+[source.crates-io]
+replace-with = "tuna"
+
+[source.tuna]
+registry = "https://mirrors.tuna.tsinghua.edu.cn/git/crates.io-index.git"
+
+[net]
+git-fetch-with-cli = true

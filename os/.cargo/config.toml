@@ -1,0 +1,21 @@
+[build]
+target = "riscv64gc-unknown-none-elf"
+
+[target.riscv64gc-unknown-none-elf]
+rustflags = [
+    "-C", "link-arg=-Tsrc/linker.ld",
+]
+
+# nightly-2022-10-19's Cargo still gates sparse registries behind the
+# sparse-registry unstable flag. Enable it here so plain `cargo build` works.
+[source.crates-io]
+replace-with = "rsproxy-sparse"
+
+[source.rsproxy-sparse]
+registry = "sparse+https://rsproxy.cn/index/"
+
+[net]
+git-fetch-with-cli = true
+
+[unstable]
+sparse-registry = true
