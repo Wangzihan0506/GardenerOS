@@ -5,3 +5,15 @@ target = "riscv64gc-unknown-none-elf"
 rustflags = [
     "-Clink-args=-Tsrc/linker.ld",
 ]
+
+[source.crates-io]
+replace-with = "rsproxy-sparse"
+
+[source.rsproxy-sparse]
+registry = "sparse+https://rsproxy.cn/index/"
+
+[net]
+git-fetch-with-cli = true
+
+[unstable]
+sparse-registry = true

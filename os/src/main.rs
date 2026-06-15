@@ -46,9 +46,12 @@ pub fn rust_main() -> ! {
     mm::init();
     println!("[kernel] back to world!");
     mm::remap_test();
+    task::add_initproc();
+    println!("after initproc!");
     trap::init();
     trap::enable_timer_interrupt();
     timer::set_next_trigger();
+    loader::list_apps();
     task::run_first_task();
     panic!("Unreachable in rust_main!");
 }
